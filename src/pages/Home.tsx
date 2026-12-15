@@ -74,7 +74,9 @@ function Home() {
                     ? 7
                     : project.slug === "volunteernet"
                       ? 5
-                      : 6
+                      : project.slug === "paint-collection"
+                        ? 12
+                        : 6
                 }
               >
                 <ProjectCard project={project} />

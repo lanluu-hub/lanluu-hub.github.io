@@ -5,6 +5,7 @@ export type Project = {
   role: string;
   technologies: string[];
   repositoryUrl?: string;
+  demoUrl?: string;
   overview?: string;
   contributions?: string[];
   implementation?: string[];
@@ -71,6 +72,37 @@ export const projects: Project[] = [
         title: "Working within existing access controls",
         description:
           "The additional admin information needed to fit the application’s existing access model. I implemented admin-specific query paths while preserving the existing role-aware/RLS architecture.",
+      },
+    ],
+  },
+  {
+    slug: "paint-collection",
+    title: "Paint Collection",
+    summary:
+      "Search saved paints, mix two colors in different proportions, and revisit the recipe behind each blend.",
+    role: "Full-stack developer · PSU team project",
+    technologies: [
+      "JavaScript", "Node.js", "Express", "MongoDB", "Mongoose", "Pug", "Bootstrap", "Jest",
+    ],
+    repositoryUrl: "https://github.com/Naton-Cai/fullstack_dev_project",
+    demoUrl: "https://fullstack-dev-project.vercel.app/paints",
+    overview:
+      "Our team built a web app for keeping track of paint colors and mixing recipes. I worked on the path from browsing the collection to choosing ingredients for a new mix.",
+    contributions: [
+      "Built the shared navigation and responsive collection cards with labeled color swatches, paint names, and hex values.",
+      "Connected the search form to the collection controller and distinguished an empty collection from a search with no matches.",
+      "Implemented the delete confirmation page and Express handlers, validating paint IDs before database queries.",
+      "Updated both mixer inputs so users can switch between saved and custom paints and preview each selection.",
+    ],
+    implementation: [
+      "Express renders Pug templates using paint records from MongoDB. On the detail page, Bootstrap places the color preview beside the recipe on larger screens and stacks them on phones.",
+      "I added optional ingredient names to the Mongoose schema so recipes can retain paint names even when two paints share a hex value. Older recipes fall back to numbered labels.",
+    ],
+    challenges: [
+      {
+        title: "Showing incomplete or inconsistent recipes",
+        description:
+          "A saved recipe can contain percentages that add up to more or less than 100%. I used the model’s tolerance to check both directions and kept the values visible alongside a warning. I verified the warning with a 60% and 30% test mix.",
       },
     ],
   },

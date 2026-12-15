@@ -67,7 +67,12 @@ function ProjectDetail() {
         </section>
 
         {project.repositoryUrl && (
-          <section className="project-detail__section">
+          <section className="project-detail__section d-flex flex-wrap gap-3">
+            {project.demoUrl && (
+              <a href={project.demoUrl} className="btn btn-light mt-4">
+                Try live demo
+              </a>
+            )}
             <a
               href={project.repositoryUrl}
               className="btn btn-outline-light mt-4"

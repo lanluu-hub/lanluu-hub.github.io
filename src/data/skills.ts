@@ -10,7 +10,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: "Frontend",
-    items: ["React", "Vite", "React Router", "Bootstrap", "HTML/CSS"],
+    items: ["React", "Vite", "React Router", "Bootstrap", "Pug", "HTML/CSS"],
   },
   {
     category: "Backend & Databases",
@@ -19,6 +19,8 @@ export const skillGroups: SkillGroup[] = [
       "Express",
       "Hono",
       "REST APIs",
+      "MongoDB",
+      "Mongoose",
       "MySQL",
       "PostgreSQL",
       "SQLite",
