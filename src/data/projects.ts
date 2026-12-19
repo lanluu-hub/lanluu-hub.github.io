@@ -6,6 +6,7 @@ export type Project = {
   technologies: string[];
   repositoryUrl?: string;
   demoUrl?: string;
+  websiteUrl?: string;
   overview?: string;
   contributions?: string[];
   implementation?: string[];
@@ -53,25 +54,31 @@ export const projects: Project[] = [
     slug: "volunteernet",
     title: "VolunteerNet.org",
     summary:
-      "Extended admin request management to show assigned volunteer names and matched client/volunteer contact information, working within the existing role-aware/RLS architecture.",
-    role: "Software Developer · PSU Capstone team project",
-    technologies: ["React", "TypeScript", "Hono", "PostgreSQL"],
+      "Helped nonprofit staff track fulfilled requests, count distinct clients and see which volunteers were assigned to each request.",
+    role: "Full-Stack Developer · PSU sponsored capstone · Summer–Fall 2026",
+    technologies: ["React", "TypeScript", "Node.js", "Hono", "PostgreSQL"],
+    websiteUrl: "https://volunteernet.org/",
     overview:
-      "Contributed to an existing volunteer coordination application as part of a PSU capstone team. My work focused on giving administrators clearer access to assignment and contact information for matched requests.",
+      "North Plains Volunteer Network connects seniors with volunteers for everyday assistance. Our five-person team inherited the application from an earlier capstone team. I extended the tools administrators use to manage requests and report on the people they serve.",
     contributions: [
-      "Enabled admins to see assigned volunteer names on matched requests.",
-      "Extended request-detail API behavior to expose matched client and volunteer contact information to admins.",
-      "Implemented admin-specific PostgreSQL query paths while preserving the existing role-aware/RLS architecture.",
-      "Delivered frontend, API, and database-layer changes through feature branches and merged pull requests.",
+      "Added dashboard metrics for fulfilled requests, fulfillment percentage and unique clients served.",
+      "Enabled administrators to submit personal service requests and claim open requests.",
+      "Displayed assigned volunteer names in request lists and detail views.",
+      "Authored three database migrations covering home addresses, driver’s license verification and transportation access policies.",
     ],
     implementation: [
-      "The existing application uses React and TypeScript, a Hono API, and PostgreSQL. My changes extended its existing request-management functionality across these layers.",
+      "I extended React components and Hono API routes and updated database verification scripts for the new address schema. At our final presentation I walked through the system architecture and the lifecycle of a service request.",
     ],
     challenges: [
       {
-        title: "Working within existing access controls",
+        title: "Counting people separately from requests",
         description:
-          "The additional admin information needed to fit the application’s existing access model. I implemented admin-specific query paths while preserving the existing role-aware/RLS architecture.",
+          "One client can receive help several times. I used SQL COUNT(DISTINCT ...) to count each client once while keeping the total number of fulfilled requests visible alongside it.",
+      },
+      {
+        title: "Keeping existing volunteer accounts working",
+        description:
+          "I built a license verification form, API and database support. Requiring verification immediately blocked existing volunteers from seeing transportation requests. The team disabled enforcement while keeping the verification tools available to administrators.",
       },
     ],
   },
@@ -80,7 +87,7 @@ export const projects: Project[] = [
     title: "Paint Collection",
     summary:
       "Search saved paints, mix two colors in different proportions, and revisit the recipe behind each blend.",
-    role: "Full-stack developer · PSU team project",
+    role: "Full-stack developer · PSU CS 465P Full Stack Web Development · Fall 2026",
     technologies: [
       "JavaScript", "Node.js", "Express", "MongoDB", "Mongoose", "Pug", "Bootstrap", "Jest",
     ],

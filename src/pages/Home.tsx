@@ -31,12 +31,11 @@ function Home() {
       <Container>
         <section aria-labelledby="hero-title">
           <h1 id="hero-title">Lan Luu</h1>
-          <p>Software Developer | Computer Science Senior</p>
+          <p>Software Engineer | Portland, Oregon</p>
           <p>
-            I build full-stack applications and software systems using React,
-            Node.js, SQL, C++, and Python. Currently completing my B.S. in
-            Computer Science at Portland State University, graduating December
-            2026.
+            I build full-stack applications with React, Node.js and SQL.
+            My work includes a property search app for IDX Exchange and
+            tools that help nonprofit staff coordinate volunteer requests.
           </p>
           <div className="d-flex flex-wrap gap-3">
             <button
@@ -64,21 +63,9 @@ function Home() {
         >
           <h2 id="selected-work-title">Selected Work</h2>
 
-          <Row className="g-4">
+          <Row className="g-4 justify-content-center">
             {projects.map((project) => (
-              <Col
-                key={project.slug}
-                xs={12}
-                lg={
-                  project.slug === "idx-property-search"
-                    ? 7
-                    : project.slug === "volunteernet"
-                      ? 5
-                      : project.slug === "paint-collection"
-                        ? 12
-                        : 6
-                }
-              >
+              <Col key={project.slug} xs={12} md={6} lg={4}>
                 <ProjectCard project={project} />
               </Col>
             ))}
@@ -123,11 +110,11 @@ function Home() {
             <Col xs={12} md={6}>
               <h3>About</h3>
               <p>
-                I’m a Computer Science senior based in Portland, Oregon, focused
-                on full-stack software development. Through my internship and
-                capstone work, I’ve built applications independently and
-                contributed to an existing team codebase. I also bring
-                professional experience in semiconductor manufacturing.
+                I graduated summa cum laude from Portland State University in
+                December 2026. My capstone team extended VolunteerNet.org,
+                where I worked on the dashboard administrators use to track
+                requests and clients served. I also bring experience coordinating
+                cleanroom work and training operators in semiconductor manufacturing.
               </p>
             </Col>
             <Col xs={12} md={6}>
@@ -136,7 +123,7 @@ function Home() {
                 <li>
                   <p>
                     <strong>Portland State University</strong> — B.S. Computer
-                    Science, expected December 2026; <strong>GPA: 3.99</strong>.
+                    Science, December 2026. Summa Cum Laude · <strong>Overall GPA: 3.99/4.00</strong>
                   </p>
                 </li>
                 <li>
@@ -161,7 +148,7 @@ function Home() {
             touch.
           </p>
           <div className="d-flex flex-wrap gap-3">
-            <a href="mailto:lanluu@pdx.edu" className="btn btn-outline-light">
+            <a href="mailto:luuquylan.keil@gmail.com" className="btn btn-outline-light">
               Email
             </a>
             <a
