@@ -158,7 +158,7 @@ function Home() {
               GitHub
             </a>
             <a
-              href="https://www.linkedin.com/in/lan-luu-4b341424a/"
+              href="https://www.linkedin.com/in/lanqluu/"
               className="btn btn-outline-light"
             >
               LinkedIn
