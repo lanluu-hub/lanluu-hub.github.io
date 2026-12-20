@@ -8,6 +8,16 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
+    id: "idx-cloud",
+    organization: "IDX Exchange",
+    role: "AWS Cloud Engineer Intern",
+    period: "September 2026 – December 2026",
+    highlights: [
+      "Practiced AWS deployment using PropertyLite, a sample real estate application supplied by IDX.",
+      "Helped teammates work through weekly assignments and shared feedback in team meetings.",
+    ],
+  },
+  {
     id: "1",
     organization: "IDX Exchange",
     role: "Software Development Engineer Intern",
@@ -20,13 +30,13 @@ export const experiences: Experience[] = [
   },
   {
     id: "2",
-    organization: "VolunteerNet.org / North Plains Volunteer Network",
-    role: "Software Developer, PSU Capstone",
+    organization: "North Plains Volunteer Network",
+    role: "Full-Stack Developer, PSU Sponsored Capstone",
     period: "Summer 2026 – Fall 2026",
     highlights: [
-      "Extended admin request management across React, Hono API, and PostgreSQL layers.",
-      "Enabled access to assigned volunteer names and matched contact information within the existing role-aware/RLS architecture.",
-      "Delivered changes through feature branches and merged pull requests.",
+      "Worked on a five-person team extending VolunteerNet.org for a nonprofit that connects seniors with volunteers.",
+      "Added three dashboard metrics and enabled administrators to create and claim service requests.",
+      "Presented the system architecture and request lifecycle at the final capstone presentation.",
     ],
   },
 ];

@@ -66,19 +66,23 @@ function ProjectDetail() {
           </ul>
         </section>
 
-        {project.repositoryUrl && (
+        {(project.websiteUrl || project.demoUrl || project.repositoryUrl) && (
           <section className="project-detail__section d-flex flex-wrap gap-3">
+            {project.websiteUrl && (
+              <a href={project.websiteUrl} className="btn project-primary mt-4">
+                Visit VolunteerNet.org
+              </a>
+            )}
             {project.demoUrl && (
-              <a href={project.demoUrl} className="btn btn-light mt-4">
+              <a href={project.demoUrl} className="btn project-primary mt-4">
                 Try live demo
               </a>
             )}
-            <a
-              href={project.repositoryUrl}
-              className="btn btn-outline-light mt-4"
-            >
-              View repository
-            </a>
+            {project.repositoryUrl && (
+              <a href={project.repositoryUrl} className="btn btn-outline-light mt-4">
+                View repository
+              </a>
+            )}
           </section>
         )}
       </Container>

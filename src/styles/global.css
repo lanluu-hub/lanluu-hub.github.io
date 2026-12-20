@@ -204,6 +204,13 @@ button:focus-visible {
   --bs-btn-active-border-color: var(--color-accent);
 }
 
+.project-detail .project-primary {
+  --bs-btn-color: var(--color-bg);
+  --bs-btn-bg: var(--color-accent);
+  --bs-btn-hover-bg: #e4c475;
+  --bs-btn-hover-border-color: var(--bs-btn-hover-bg);
+}
+
 /* Homepage section rhythm */
 .home-section {
   padding-block: clamp(2.5rem, 6vw, 4.5rem);
